@@ -1,0 +1,29 @@
+.header{
+    background-color: aqua;
+    display: flex;
+    position: sticky;
+    width: 100%; 
+    top: 0;
+    z-index: 100;
+}
+.logo{
+    padding: 20px;
+}
+.menu{
+    padding: 20px;
+}
+.hero{
+    position: absolute;
+    top: 190px;
+}
+
+.hero-imagen img{
+    height: 60px;
+    float: right;
+    
+}
+.btn-registro{
+    position: relative;
+    top: 0;
+    right: 0;
+}
