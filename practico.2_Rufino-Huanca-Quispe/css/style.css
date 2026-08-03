@@ -1,22 +1,117 @@
 .header{
-    background-color: aqua;
+    align-items: center;
+    background-color: black;
+    color: white;
     display: flex;
-    position: sticky;
-    width: 100%; 
-    top: 0;
-    z-index: 100;
-}
-.logo{
+    justify-content: space-between;
+    left: 0;
     padding: 20px;
+    position: sticky;
+    top: 0;
+    width: 100%;
+    z-index: 20;
+}
+.logo img{
+    display: block;
 }
 .menu{
-    padding: 20px;
+    padding: 0 30px 0 0;
 }
 .hero{
-    position: absolute;
-    top: 190px;
+    align-items: center;
+    display: flex;
+    justify-content: space-between;
+    padding: 100px 20px 40px;
 }
-
+.hero-texto{
+    flex: 1;
+}
+.hero-imagen{
+    flex: 1;
+    position: relative;
+}
+.hero-imagen img{
+    height: auto;
+    width: 100%;
+}
+.btn-registro{
+    background-color: red;
+    bottom: 20px;
+    color: white;
+    left: 20px;
+    position: absolute;
+    
+}
+.historia{
+    padding: 40px 20px;
+}
+.historia img{
+    float: left;
+    margin: 0 20px 10px 0;
+    width: 250px;
+}
+.juegos{
+    padding: 40px 20px;
+}
+.contenedor-juegos{
+    display: grid;
+    gap: 20px;
+    grid-template-columns: repeat(3, 1fr);
+}
+.card{
+    background-color: #eee;
+    border-radius: 20px;
+    overflow: hidden;
+    padding: 10px;
+    position: relative;
+    text-align: center;
+}
+.card img{
+    border-radius: 20px;
+    width: 100%;
+}
+.card .top{
+    background-color: yellow;
+    border-radius: 9px;
+    color: black;
+    font-weight: bold;
+    padding: 5px 10px;
+    position: absolute;
+    right: 10px;
+    top: 10px;
+    
+}
+.noticias{
+    background: white;
+    padding: 40px 20px;
+    text-align: center;
+}
+.footer{
+    background-color: black;
+    color: white;
+    margin-bottom: 100px;
+    padding: 20px;
+    text-align: center;
+}
+.chat{
+    background-color: green;
+    border: 2px solid greenyellow;
+    border-radius: 9px;
+    bottom: 20px;
+    color: #fff;
+    padding: 8px 20px;
+    position: fixed;
+    right: 20px;    
+    text-align: center;
+    width: 135px;
+    z-index: 20;
+}
+.chat:hover {
+    color: chartreuse;
+    background-color: transparent;
+    border-radius: 6px;
+    transform: translateY(-6px);
+}
 .hero-imagen img{
     height: 60px;
     float: right;
